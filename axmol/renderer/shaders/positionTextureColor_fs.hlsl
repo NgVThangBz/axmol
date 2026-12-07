@@ -2,8 +2,6 @@
 
 #if defined(USE_POINT_SAMPLER) && USE_POINT_SAMPLER
 #define TEXTURE_SAMPLER PointClamp
-#elif defined(USE_WRAP_SAMPLER) && USE_WRAP_SAMPLER
-#define TEXTURE_SAMPLER LinearWrap
 #else
 #define TEXTURE_SAMPLER LinearClamp
 #endif
